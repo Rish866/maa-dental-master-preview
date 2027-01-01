@@ -8,7 +8,9 @@
 <meta property="og:title" content="Maa Dental Clinic, Vashi — Confidence Begins With Your Smile">
 <meta property="og:description" content="A premium dental experience in Sector 9, Vashi, Navi Mumbai. Book an appointment enquiry on WhatsApp or call +91 98193 27552.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/tooth-hero.webp">
+<meta property="og:image" content="https://rish866.github.io/maa-dental-master-preview/assets/tooth-hero.webp">
+<meta name="theme-color" content="#050d1f">
+<link rel="canonical" href="https://rish866.github.io/maa-dental-master-preview/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050d1f'/%3E%3Cpath d='M14 44V22l10 12 8-12 8 12 10-12v22' stroke='%23c9a35c' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -186,7 +188,37 @@ h1{font-size:clamp(46px,13.5vw,64px)}.lede{font-size:16.5px}.hero-ctas{margin-to
 .sticky-cta a{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:16px;font:800 12.5px Manrope;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;box-shadow:0 18px 40px -14px rgba(0,0,0,.6)}
 .sticky-cta .call{background:var(--pearl);color:var(--navy)}
 .sticky-cta .wa{background:#1faa55;color:#fff}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.marquee-track{animation:none}#loader .bar i{animation:none}}
+
+/* ===== V4 polish ===== */
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:6px}
+.btn{position:relative;overflow:hidden}
+.btn:after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-22deg);transition:left .65s ease;pointer-events:none}
+.btn:hover:after{left:125%}
+.btn:active{transform:translateY(0) scale(.985)}
+.lang button{min-height:44px;padding:10px 16px}
+.linkbtn{position:relative}
+.linkbtn:after{content:"";position:absolute;left:4px;right:4px;bottom:8px;height:1px;background:var(--gold2);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.linkbtn:hover:after{transform:scaleX(1)}
+.treat-visual{transition:transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .6s}
+.treat-row:hover .treat-visual{transform:translateY(-6px);box-shadow:0 64px 110px -44px rgba(0,0,0,.9)}
+.treat-3d{position:absolute;right:0;top:0;width:52%;height:100%;z-index:2;cursor:grab;touch-action:pan-y;
+ background:radial-gradient(95% 95% at 62% 46%,rgba(5,13,31,0) 30%,rgba(5,13,31,.55) 82%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.treat-3d:active{cursor:grabbing}
+.treat-3d-tag{position:absolute;left:14px;bottom:14px;z-index:3;background:rgba(5,13,31,.72);color:#f3e9d2;font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:7px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.doc-photo{width:210px;aspect-ratio:4/5;border-radius:110px 110px 26px 26px;border:1px solid rgba(228,201,138,.55);
+ background:linear-gradient(165deg,rgba(228,201,138,.16),rgba(255,255,255,.03) 55%,rgba(5,13,31,.35));
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;position:relative;z-index:1;text-align:center;padding:20px}
+.doc-photo .mono{font-family:Fraunces,Georgia,serif;font-size:64px;color:var(--gold2);line-height:1}
+.doc-photo small{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#a9b4cc;font-weight:800}
+.doc-fields{list-style:none;margin-top:24px;max-width:640px;position:relative;z-index:1}
+.doc-fields li{display:flex;justify-content:space-between;gap:20px;padding:13px 2px;border-bottom:1px solid rgba(255,255,255,.13);font-size:14.5px}
+.doc-fields span{color:#8d99b5;letter-spacing:.14em;text-transform:uppercase;font-size:11px;font-weight:800;padding-top:3px}
+.doc-fields b{color:#e8ecf5;font-weight:600;text-align:right}
+.gal figcaption{position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(253,250,244,.88);color:var(--navy);font-size:10.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.gal .img-card{transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.gal .img-card:hover{transform:translateY(-6px)}
+@media(max-width:760px){.doc-photo{width:170px}.treat-3d{width:58%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.marquee-track{animation:none}#loader .bar i{animation:none}.btn:after{display:none}}
 </style>
 </head>
 <body>
@@ -268,10 +300,10 @@ h1{font-size:clamp(46px,13.5vw,64px)}.lede{font-size:16.5px}.hero-ctas{margin-to
 <div class="sec-head reveal"><p class="eyebrow dark-e" data-en="Meet our doctors" data-hi="हमारे डॉक्टर">Meet our doctors</p>
 <h2><span data-en="The hands behind" data-hi="मुस्कान के पीछे">The hands behind</span> <em data-en="the smile." data-hi="के हाथ।">the smile.</em></h2></div>
 <div class="doc-panel reveal">
-<div class="doc-seal" aria-hidden="true">M</div>
+<div class="doc-photo" role="img" aria-label="Doctor photograph to be added after clinic confirmation"><span class="mono" aria-hidden="true">M</span><small data-en="Doctor photograph" data-hi="डॉक्टर की तस्वीर">Doctor photograph</small><small data-en="To be added" data-hi="जोड़ी जाएगी">To be added</small></div>
 <div><h3 data-en="Doctor profile — to be confirmed by the clinic" data-hi="डॉक्टर परिचय — क्लिनिक द्वारा पुष्टि शेष">Doctor profile — to be confirmed by the clinic</h3>
 <p data-en="This space is reserved for the clinic's doctor profile, qualifications and registration details, to be published exactly as the clinic confirms them. We do not invent credentials. Until then, call the clinic and the team will introduce themselves personally." data-hi="यह स्थान क्लिनिक के डॉक्टर परिचय, योग्यता और पंजीकरण विवरण के लिए आरक्षित है, जो क्लिनिक की पुष्टि के अनुसार ही प्रकाशित होगा। हम योग्यताएँ नहीं गढ़ते। तब तक क्लिनिक को कॉल करें, टीम स्वयं परिचय देगी।">This space is reserved for the clinic's doctor profile, qualifications and registration details, to be published exactly as the clinic confirms them. We do not invent credentials. Until then, call the clinic and the team will introduce themselves personally.</p>
-<p style="margin-top:26px"><a class="btn ghost-l sm" href="tel:+919819327552" data-en="Call the clinic" data-hi="क्लिनिक को कॉल करें">Call the clinic</a></p></div>
+<ul class="doc-fields"><li><span data-en="Name" data-hi="नाम">Name</span><b data-en="To be confirmed by the clinic" data-hi="क्लिनिक द्वारा पुष्टि शेष">To be confirmed by the clinic</b></li><li><span data-en="Qualifications" data-hi="योग्यता">Qualifications</span><b data-en="To be confirmed" data-hi="पुष्टि शेष">To be confirmed</b></li><li><span data-en="Registration" data-hi="पंजीकरण">Registration</span><b data-en="To be confirmed" data-hi="पुष्टि शेष">To be confirmed</b></li><li><span data-en="Experience" data-hi="अनुभव">Experience</span><b data-en="To be confirmed" data-hi="पुष्टि शेष">To be confirmed</b></li></ul><p style="margin-top:26px"><a class="btn ghost-l sm" href="tel:+919819327552" data-en="Call the clinic" data-hi="क्लिनिक को कॉल करें">Call the clinic</a></p></div>
 </div></div></section>
 
 <!-- TREATMENTS -->
@@ -312,10 +344,14 @@ h1{font-size:clamp(46px,13.5vw,64px)}.lede{font-size:16.5px}.hero-ctas{margin-to
 <h2><span data-en="The feeling," data-hi="वह एहसास,">The feeling,</span> <em data-en="illustrated." data-hi="चित्रों में।">illustrated.</em></h2>
 <p data-en="These are concept images showing the experience this design imagines. Photographs of the actual clinic will replace them once the clinic shares its own." data-hi="ये कॉन्सेप्ट चित्र हैं जो इस डिज़ाइन द्वारा कल्पित अनुभव दिखाते हैं। क्लिनिक की वास्तविक तस्वीरें मिलने पर वे इनका स्थान लेंगी।">These are concept images showing the experience this design imagines. Photographs of the actual clinic will replace them once the clinic shares its own.</p></div>
 <div class="gal">
-<div class="img-card reveal"><img class="parallax" src="assets/smile-macro.webp" alt="Illustrative portrait of a confident smile" loading="lazy"><span class="concept-tag" data-en="Illustrative image" data-hi="उदाहरण चित्र">Illustrative image</span></div>
-<div class="img-card reveal"><img class="parallax" src="assets/clinic-dark.webp" alt="Concept image of a premium dental lounge" loading="lazy"><span class="concept-tag" data-en="Concept image" data-hi="कॉन्सेप्ट चित्र">Concept image</span></div>
-<div class="img-card reveal"><img class="parallax" src="assets/implant.webp" alt="Concept render of a dental implant" loading="lazy"><span class="concept-tag" data-en="Concept render" data-hi="कॉन्सेप्ट चित्र">Concept render</span></div>
-<div class="img-card reveal"><img class="parallax" src="assets/tooth-hero.webp" alt="Concept render of a porcelain tooth sculpture" loading="lazy"><span class="concept-tag" data-en="Concept render" data-hi="कॉन्सेप्ट चित्र">Concept render</span></div>
+<div class="img-card reveal"><!-- REAL PHOTO SLOT: replace src with clinic photograph, then remove the concept-tag span -->
+<img class="parallax" src="assets/smile-macro.webp" alt="Illustrative portrait of a confident smile" loading="lazy"><span class="concept-tag" data-en="Illustrative image" data-hi="उदाहरण चित्र">Illustrative image</span><figcaption data-en="Slot 01 · Patient smile" data-hi="स्लॉट 01 · मरीज़ मुस्कान">Slot 01 · Patient smile</figcaption></div>
+<div class="img-card reveal"><!-- REAL PHOTO SLOT: replace src with clinic photograph, then remove the concept-tag span -->
+<img class="parallax" src="assets/clinic-dark.webp" alt="Concept image of a premium dental lounge" loading="lazy"><span class="concept-tag" data-en="Concept image" data-hi="कॉन्सेप्ट चित्र">Concept image</span><figcaption data-en="Slot 02 · Reception" data-hi="स्लॉट 02 · रिसेप्शन">Slot 02 · Reception</figcaption></div>
+<div class="img-card reveal"><!-- REAL PHOTO SLOT: replace src with clinic photograph, then remove the concept-tag span -->
+<img class="parallax" src="assets/implant.webp" alt="Concept render of a dental implant" loading="lazy"><span class="concept-tag" data-en="Concept render" data-hi="कॉन्सेप्ट चित्र">Concept render</span><figcaption data-en="Slot 03 · Treatment room" data-hi="स्लॉट 03 · उपचार कक्ष">Slot 03 · Treatment room</figcaption></div>
+<div class="img-card reveal"><!-- REAL PHOTO SLOT: replace src with clinic photograph, then remove the concept-tag span -->
+<img class="parallax" src="assets/tooth-hero.webp" alt="Concept render of a porcelain tooth sculpture" loading="lazy"><span class="concept-tag" data-en="Concept render" data-hi="कॉन्सेप्ट चित्र">Concept render</span><figcaption data-en="Slot 04 · Clinic detail" data-hi="स्लॉट 04 · क्लिनिक विवरण">Slot 04 · Clinic detail</figcaption></div>
 </div></div></section>
 
 <!-- WHY -->
@@ -409,32 +445,32 @@ var half=words.map(function(w){return "<span>"+w+" <b>✦</b></span>"}).join("")
 document.getElementById("mqTrack").innerHTML=half+half;
 /* treatments (verified via public reviews) */
 var TREAT=[
-{n:"Teeth Cleaning & Scaling",h:"दाँतों की सफ़ाई और स्केलिंग",img:"assets/smile-macro.webp",alt:"Illustrative close-up of a confident smile",
+{kind:"clean",n:"Teeth Cleaning & Scaling",h:"दाँतों की सफ़ाई और स्केलिंग",img:"assets/smile-macro.webp",alt:"Illustrative close-up of a confident smile",
  d:"Removal of plaque and tartar for healthier gums and a fresher smile — the treatment reviewers mention most.",
  dh:"प्लाक और टार्टर हटाकर स्वस्थ मसूड़े और ताज़ा मुस्कान — समीक्षकों द्वारा सबसे अधिक उल्लेखित उपचार।",
  m:"A professional cleaning reaches deposits brushing cannot. The clinic will advise how often you need it after examining your gums.",
  mh:"पेशेवर सफ़ाई उन जमावों तक पहुँचती है जहाँ ब्रश नहीं पहुँचता। मसूड़ों की जाँच के बाद क्लिनिक बताएगा कि आपको कितनी बार इसकी आवश्यकता है।"},
-{n:"Dental Implants",h:"डेंटल इम्प्लांट",img:"assets/implant.webp",alt:"Concept render of a porcelain dental implant",
+{kind:"implant",n:"Dental Implants",h:"डेंटल इम्प्लांट",img:"assets/implant.webp",alt:"Concept render of a porcelain dental implant",
  d:"Permanent replacement for missing teeth. Reviewers describe implant treatment here as comfortable and well explained.",
  dh:"गायब दाँतों का स्थायी प्रतिस्थापन। समीक्षक यहाँ इम्प्लांट उपचार को आरामदायक और अच्छी तरह समझाया गया बताते हैं।",
  m:"Implants are planned in stages after clinical assessment. Suitability, timeline and cost are confirmed by the clinic for your case.",
  mh:"इम्प्लांट नैदानिक मूल्यांकन के बाद चरणों में योजनाबद्ध होते हैं। उपयुक्तता, समय और लागत क्लिनिक आपके मामले के लिए निश्चित करता है।"},
-{n:"Root Canal Treatment",h:"रूट कैनाल उपचार",img:"assets/tooth-hero.webp",alt:"Concept render of a translucent porcelain tooth",
+{kind:"root",n:"Root Canal Treatment",h:"रूट कैनाल उपचार",img:"assets/tooth-hero.webp",alt:"Concept render of a translucent porcelain tooth",
  d:"Saving a painful or infected tooth instead of removing it, mentioned in patient reviews of this clinic.",
  dh:"दर्दनाक या संक्रमित दाँत को निकालने के बजाय बचाना, इस क्लिनिक की मरीज़ समीक्षाओं में उल्लेखित।",
  m:"When the inner pulp is infected, root canal treatment cleans and seals the tooth. The clinic confirms whether your tooth can be saved.",
  mh:"जब आंतरिक गूदा संक्रमित हो, रूट कैनाल उपचार दाँत को साफ़ करके सील करता है। क्लिनिक पुष्टि करता है कि आपका दाँत बचाया जा सकता है या नहीं।"},
-{n:"Crowns & Bridges",h:"क्राउन और ब्रिज",img:"assets/implant.webp",alt:"Concept render of a porcelain crown",
+{kind:"crown",n:"Crowns & Bridges",h:"क्राउन और ब्रिज",img:"assets/implant.webp",alt:"Concept render of a porcelain crown",
  d:"Restoring strength and appearance to damaged or missing teeth — reviewers mention crown fitting here.",
  dh:"क्षतिग्रस्त या गायब दाँतों की मज़बूती और रूप बहाल करना — समीक्षक यहाँ क्राउन फिटिंग का उल्लेख करते हैं।",
  m:"Material and design options are discussed after examination, with cost explained before work begins.",
  mh:"जाँच के बाद सामग्री और डिज़ाइन विकल्पों पर चर्चा होती है, काम शुरू होने से पहले लागत समझाई जाती है।"},
-{n:"Dental Fillings",h:"दाँतों की भराई",img:"assets/smile-hero.webp",alt:"Illustrative portrait of a confident smile",
+{kind:"fill",n:"Dental Fillings",h:"दाँतों की भराई",img:"assets/smile-hero.webp",alt:"Illustrative portrait of a confident smile",
  d:"Repairing cavities and chipped teeth, including the cosmetic fillings patients mention in reviews.",
  dh:"गुहाओं और टूटे दाँतों की मरम्मत, समीक्षाओं में उल्लेखित कॉस्मेटिक भराई सहित।",
  m:"Filling type depends on the size and position of the cavity. The clinic advises the right option for your tooth.",
  mh:"भराई का प्रकार गुहा के आकार और स्थान पर निर्भर करता है। क्लिनिक आपके दाँत के लिए सही विकल्प सुझाता है।"},
-{n:"Children's Dentistry & Braces",h:"बच्चों की दंत चिकित्सा और ब्रेसेस",img:"assets/family-smile.webp",alt:"Illustrative image of a father and daughter smiling",
+{kind:"braces",n:"Children's Dentistry & Braces",h:"बच्चों की दंत चिकित्सा और ब्रेसेस",img:"assets/family-smile.webp",alt:"Illustrative image of a father and daughter smiling",
  d:"Reviews praise patience with young patients, including a daughter's braces treatment.",
  dh:"समीक्षाएँ युवा मरीज़ों के प्रति धैर्य की प्रशंसा करती हैं, एक बेटी के ब्रेसेस उपचार सहित।",
  m:"Children are settled gently before any procedure. The clinic confirms what your child needs after a friendly first check.",
@@ -443,7 +479,9 @@ var lang="en",list=document.getElementById("treatList"),sel=document.getElementB
 function renderTreat(){
  list.innerHTML=TREAT.map(function(t,i){
   return '<article class="treat-row reveal'+(i%2?' flip':'')+'">'
-  +'<div class="treat-visual"><img class="parallax" src="'+t.img+'" alt="'+t.alt+'" loading="lazy">'
+  +'<div class="treat-visual"><img class="parallax" src="'+t.img+'" alt="'+t.alt+'" loading="lazy" decoding="async">'
+  +'<canvas class="treat-3d" data-kind="'+t.kind+'" role="img" aria-label="Interactive 3D concept visual for '+t.n+'. Drag to rotate."></canvas>'
+  +'<span class="treat-3d-tag">'+(lang==="hi"?"इंटरैक्टिव 3D · कॉन्सेप्ट":"Interactive 3D · Concept")+'</span>'
   +'<span class="concept-tag">'+(lang==="hi"?"कॉन्सेप्ट चित्र":"Concept visual")+'</span></div>'
   +'<div><div class="treat-num">— 0'+(i+1)+' / 06</div><h3>'+(lang==="hi"?t.h:t.n)+'</h3>'
   +'<p>'+(lang==="hi"?t.dh:t.d)+'</p><div class="more">'+(lang==="hi"?t.mh:t.m)+'</div>'
@@ -460,12 +498,13 @@ function renderTreat(){
   setTimeout(function(){document.getElementById("fName").focus({preventScroll:true})},750);})});
 }
 renderTreat();
+if(window.__initTreat3D)window.__initTreat3D();
 /* language */
 function setLang(l){lang=l;document.documentElement.lang=l==="hi"?"hi":"en";
  document.querySelectorAll("[data-en]").forEach(function(el){el.textContent=l==="hi"?el.dataset.hi:el.dataset.en});
  document.getElementById("langEn").classList.toggle("on",l==="en");
  document.getElementById("langHi").classList.toggle("on",l==="hi");
- var keep=sel.selectedIndex;renderTreat();sel.selectedIndex=keep<0?0:keep;initMotion(true)}
+ var keep=sel.selectedIndex;renderTreat();sel.selectedIndex=keep<0?0:keep;initMotion(true);if(window.__initTreat3D)window.__initTreat3D()}
 document.getElementById("langEn").addEventListener("click",function(){setLang("en")});
 document.getElementById("langHi").addEventListener("click",function(){setLang("hi")});
 /* nav */
@@ -620,8 +659,8 @@ function buildGeometry(){
 
 /* --- scene --- */
 const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,preserveDrawingBuffer:!!q.get('still')});
-renderer.setPixelRatio(q.get('still')?1:Math.min(devicePixelRatio,innerWidth<760?1.6:1.9));
-renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.02;
+renderer.setPixelRatio(q.get('still')?1:Math.min(devicePixelRatio,innerWidth<760?1.5:1.75));
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
 const scene=new THREE.Scene();
 scene.fog=new THREE.FogExp2(0x050d1f,0.026);
 const camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.set(0,.1,10.5);
@@ -635,11 +674,27 @@ const top=new THREE.SpotLight(0xffe6bb,120,40,.5,.7);top.position.set(2,9,5);sce
 
 const group=new THREE.Group();scene.add(group);
 const geo=buildGeometry();
+/* subtle enamel roughness variation */
+const rc=document.createElement('canvas');rc.width=rc.height=256;
+const rg=rc.getContext('2d');rg.fillStyle='#8a8a8a';rg.fillRect(0,0,256,256);
+for(let i=0;i<2600;i++){const v=110+Math.random()*70|0;
+  rg.fillStyle='rgb('+v+','+v+','+v+')';
+  rg.beginPath();rg.arc(Math.random()*256,Math.random()*256,Math.random()*7+1,0,7);rg.fill();}
+const roughTex=new THREE.CanvasTexture(rc);
+roughTex.wrapS=roughTex.wrapT=THREE.RepeatWrapping;roughTex.repeat.set(3,3);
+/* vertex tint: pearl crown to warm root */
+{const pa=geo.attributes.position,cols=new Float32Array(pa.count*3);
+ const crown=new THREE.Color(0xfffaf0),root=new THREE.Color(0xe8cf9f),tmp=new THREE.Color();
+ for(let i=0;i<pa.count;i++){const t=Math.min(1,Math.max(0,(pa.getY(i)+1.9)/3.4));
+   tmp.copy(root).lerp(crown,Math.pow(t,.75));
+   cols[i*3]=tmp.r;cols[i*3+1]=tmp.g;cols[i*3+2]=tmp.b;}
+ geo.setAttribute('color',new THREE.BufferAttribute(cols,3));}
 const porcelain=new THREE.MeshPhysicalMaterial({
-  color:0xf1e3c8,roughness:.30,metalness:0,clearcoat:.85,clearcoatRoughness:.22,
-  sheen:.8,sheenColor:new THREE.Color(0xffdfae),sheenRoughness:.55,
-  iridescence:.18,iridescenceIOR:1.3,envMapIntensity:.62,
-  specularIntensity:.9,emissive:0x1a1206,emissiveIntensity:.35});
+  color:0xfff4e0,vertexColors:true,roughness:.34,roughnessMap:roughTex,metalness:0,
+  clearcoat:1,clearcoatRoughness:.16,
+  sheen:1,sheenColor:new THREE.Color(0xffe3b0),sheenRoughness:.45,
+  iridescence:.22,iridescenceIOR:1.3,envMapIntensity:.88,
+  specularIntensity:1,emissive:0x1a1206,emissiveIntensity:.3});
 const tooth=new THREE.Mesh(geo,porcelain);group.add(tooth);
 const rimShell=new THREE.Mesh(geo,new THREE.ShaderMaterial({
   transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.BackSide,
@@ -673,7 +728,7 @@ canvas.addEventListener('pointerdown',e=>{dragging=true;lx=e.clientX;ly=e.client
   try{canvas.setPointerCapture(e.pointerId)}catch(_){}});
 canvas.addEventListener('pointermove',e=>{if(!dragging)return;
   const dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;
-  rotY+=dx*.008;rotX=Math.max(-.6,Math.min(.6,rotX+dy*.004));velY=dx*.008;});
+  rotY+=dx*.008;rotX=Math.max(-.6,Math.min(.6,rotX+dy*.004));velY=velY*.55+dx*.008*.45;});
 const endDrag=()=>dragging=false;
 canvas.addEventListener('pointerup',endDrag);canvas.addEventListener('pointercancel',endDrag);
 addEventListener('pointermove',e=>{tx2=e.clientX/innerWidth-.5;ty2=e.clientY/innerHeight-.5},{passive:true});
@@ -691,14 +746,15 @@ new IntersectionObserver(en=>{visible=en[0].isIntersecting}).observe(canvas);
 const clock=new THREE.Clock();let firstFrame=true,stillFrames=0;
 (function loop(){
   if(!still||++stillFrames<4)requestAnimationFrame(loop);
-  if(!visible&&!firstFrame)return;
+  if((!visible||document.hidden)&&!firstFrame)return;
   const t=still?1.2:clock.getElapsedTime();
-  if(!dragging&&!still){rotY+=velY;velY*=.94;if(Math.abs(velY)<.0006)rotY+=.0022;}
+  if(!dragging&&!still){rotY+=velY;velY*=.955;rotX+=(0.05-rotX)*.012;if(Math.abs(velY)<.0006)rotY+=.0022;}
   mx+=(tx2-mx)*.04;my+=(ty2-my)*.04;
   const sp=Math.min(scrollY/innerHeight,1);
   tooth.rotation.y=rotY+sp*1.15;tooth.rotation.x=rotX+sp*.18;
   tooth.rotation.z=still?0:Math.sin(t*.5)*.02;
   rimShell.rotation.copy(tooth.rotation);
+  rim.position.x=6+Math.sin(t*.35)*1.6;rim.position.y=-2+Math.cos(t*.28)*1.1;
   group.position.y=(still?0:Math.sin(t*.8)*.09)+sp*.7;
   ring.rotation.z=t*.08;ring2.rotation.z=-t*.05;
   dust.rotation.y=t*.02;
@@ -710,7 +766,166 @@ const clock=new THREE.Clock();let firstFrame=true,stillFrames=0;
   if(firstFrame){firstFrame=false;canvas.dataset.ready='1';
     const l=document.getElementById('loader');if(l)l.classList.add('done');}
 })();
+window.__dental3D={THREE,buildGeometry,geo,porcelain,gold,RoomEnvironment};
 }catch(err){console.warn('3D hero fallback',err);fallback();}
+</script>
+<script type="module">
+/* ===== Treatment 3D storytelling — lazy mini scenes, drag to rotate ===== */
+const reducedM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stillM = new URLSearchParams(location.search).get('still') || reducedM;
+let shared = null;
+function getShared(){
+  if(shared) return shared;
+  const D = window.__dental3D;
+  if(!D) return null;
+  const {THREE} = D;
+  shared = { THREE,
+    toothGeo: D.geo||D.buildGeometry(),
+    porcelain: new THREE.MeshPhysicalMaterial({color:0xf6ead2,roughness:.28,clearcoat:1,clearcoatRoughness:.18,
+      sheen:.9,sheenColor:new THREE.Color(0xffe3b0),envMapIntensity:.85,specularIntensity:1}),
+    gold: D.gold,
+    titanium: new THREE.MeshStandardMaterial({color:0xb9c2cc,roughness:.32,metalness:.95,envMapIntensity:1.3}),
+    glow: new THREE.MeshBasicMaterial({color:0xe4c98a,transparent:true,opacity:.9}),
+  };
+  return shared;
+}
+function buildKind(S, kind){
+  const {THREE} = S;
+  const g = new THREE.Group();
+  const tooth = (s=1)=>{ const m=new THREE.Mesh(S.toothGeo,S.porcelain); m.scale.setScalar(s); return m; };
+  if(kind==='implant'){
+    const cpts=[]; for(let i=0;i<=14;i++){const t=i/14;
+      cpts.push(new THREE.Vector2(.30+.52*Math.sin(Math.PI*(.12+.66*t)), t*1.35));}
+    const crown = new THREE.Mesh(new THREE.LatheGeometry(cpts,48), S.porcelain);
+    crown.position.y = .55; crown.scale.set(1,1,.86); g.add(crown);
+    const cusp = new THREE.Mesh(new THREE.SphereGeometry(.62,36,24), S.porcelain);
+    cusp.position.y = 1.92; cusp.scale.set(1,.42,.86); g.add(cusp);
+    const body = new THREE.Mesh(new THREE.CylinderGeometry(.30,.13,1.7,36), S.titanium);
+    body.position.y = -.55; g.add(body);
+    for(let i=0;i<7;i++){
+      const thread = new THREE.Mesh(new THREE.TorusGeometry(.315-i*.026,.045,10,40), S.titanium);
+      thread.rotation.x = Math.PI/2; thread.position.y = .12-i*.22; g.add(thread);
+    }
+    const collar = new THREE.Mesh(new THREE.CylinderGeometry(.40,.34,.30,36), S.gold);
+    collar.position.y = .42; g.add(collar);
+    g.position.y = -.35;
+  } else if(kind==='crown'){
+    const base = tooth(.8); base.position.y = -.55; g.add(base);
+    const pts=[]; for(let i=0;i<=12;i++){const t=i/12;
+      pts.push(new THREE.Vector2(.86*Math.sin(Math.PI*(.16+.62*t))+.08, -0.1+t*1.25));}
+    const cap = new THREE.Mesh(new THREE.LatheGeometry(pts,48),
+      new THREE.MeshPhysicalMaterial({color:0xe9c979,roughness:.2,metalness:.85,clearcoat:1,envMapIntensity:1.4}));
+    cap.position.y = .95; cap.scale.set(1,1,.86); g.add(cap);
+    g.userData.float = cap;
+  } else if(kind==='root'){
+    const t = tooth(.92); g.add(t);
+    [[.42,.24],[-.42,.24],[0,-.42]].forEach(([x,z])=>{
+      const curve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(x*.4,.95,z*.4), new THREE.Vector3(x*.75,.1,z*.75),
+        new THREE.Vector3(x*1.05,-1.1,z*1.05), new THREE.Vector3(x*1.18,-1.85,z*1.18)]);
+      g.add(new THREE.Mesh(new THREE.TubeGeometry(curve,32,.055,8), S.glow));
+    });
+    const core = new THREE.Mesh(new THREE.SphereGeometry(.30,28,20), S.glow);
+    core.position.y = .85; core.scale.y = .7; g.add(core);
+  } else if(kind==='fill'){
+    const t = tooth(.92); g.add(t);
+    const inlay = new THREE.Mesh(new THREE.SphereGeometry(.34,32,24), S.gold);
+    inlay.position.set(.18,1.22,.1); inlay.scale.set(1.25,.5,1.1); g.add(inlay);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(1.55,.02,10,90), S.gold);
+    ring.rotation.x = 1.25; ring.position.y = .2; g.add(ring); g.userData.spin = ring;
+  } else if(kind==='braces'){
+    for(let i=0;i<7;i++){
+      const a = (i-3)*.42;
+      const t = tooth(.34);
+      t.position.set(Math.sin(a)*2.5, Math.cos(a)*.55-.4, (Math.cos(a)-1)*1.5);
+      t.rotation.y = -a; t.rotation.x = Math.PI; g.add(t);
+      const bracket = new THREE.Mesh(new THREE.BoxGeometry(.20,.16,.10), S.titanium);
+      bracket.position.set(Math.sin(a)*2.5, Math.cos(a)*.55-.95, (Math.cos(a)-1)*1.5+.42);
+      bracket.rotation.y = -a; g.add(bracket);
+    }
+    const wirePts=[]; for(let i=0;i<=24;i++){const a=(i/24-.5)*2.6;
+      wirePts.push(new THREE.Vector3(Math.sin(a)*2.5, Math.cos(a)*.55-.95, (Math.cos(a)-1)*1.5+.50));}
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(wirePts),48,.028,8), S.gold));
+    g.position.y = .25;
+  } else { /* clean */
+    const t = tooth(.92); g.add(t);
+    const N=90, pp=new Float32Array(N*3);
+    for(let i=0;i<N;i++){const a=Math.random()*6.28,r=1.2+Math.random()*.9;
+      pp[i*3]=Math.cos(a)*r; pp[i*3+1]=(Math.random()-.5)*3.4; pp[i*3+2]=Math.sin(a)*r*.6;}
+    const pg=new THREE.BufferGeometry(); pg.setAttribute('position',new THREE.BufferAttribute(pp,3));
+    const spark=new THREE.Points(pg,new THREE.PointsMaterial({color:0xffe9bb,size:.07,transparent:true,opacity:.9,depthWrite:false}));
+    g.add(spark); g.userData.spin = spark;
+    const ring=new THREE.Mesh(new THREE.TorusGeometry(1.6,.018,10,90),S.gold);
+    ring.rotation.x=1.3; ring.position.y=-.2; g.add(ring);
+  }
+  return g;
+}
+const live = new Map();
+function initCanvas(canvas){
+  if(live.has(canvas)) return;
+  const S = getShared(); if(!S){ canvas.style.display='none'; return; }
+  const {THREE} = S;
+  let renderer;
+  try{ renderer = new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,
+    preserveDrawingBuffer:!!stillM}); }
+  catch(e){ canvas.style.display='none'; return; }
+  renderer.setPixelRatio(stillM?1:Math.min(devicePixelRatio,1.6));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.08;
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(36,1,.1,50); camera.position.set(0,.2,8.6);
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  const D = window.__dental3D;
+  scene.environment = pmrem.fromScene(new D.RoomEnvironment(),.04).texture;
+  const key=new THREE.DirectionalLight(0xfff3e0,1.8); key.position.set(4,6,6); scene.add(key);
+  const rim=new THREE.PointLight(0xc9a35c,60,30); rim.position.set(5,-2,3); scene.add(rim);
+  const fill=new THREE.PointLight(0x7fa8e0,26,30); fill.position.set(-6,2,4); scene.add(fill);
+  scene.add(new THREE.AmbientLight(0x24355c,.6));
+  const model = buildKind(S, canvas.dataset.kind);
+  scene.add(model);
+  const state = {renderer,scene,camera,model,rotY:.55,vel:0,drag:false,lx:0,visible:false,frames:0,canvas};
+  live.set(canvas,state);
+  canvas.dataset.ready='1';
+  canvas.addEventListener('pointerdown',e=>{state.drag=true;state.lx=e.clientX;
+    try{canvas.setPointerCapture(e.pointerId)}catch(_){}});
+  canvas.addEventListener('pointermove',e=>{if(!state.drag)return;
+    const dx=e.clientX-state.lx; state.lx=e.clientX;
+    state.rotY+=dx*.01; state.vel=state.vel*.55+dx*.01*.45;});
+  const end=()=>state.drag=false;
+  canvas.addEventListener('pointerup',end); canvas.addEventListener('pointercancel',end);
+  new IntersectionObserver(en=>{ state.visible=en[0].isIntersecting;
+    if(state.visible) requestAnimationFrame(()=>tick(state)); },{threshold:.12}).observe(canvas);
+  requestAnimationFrame(()=>tick(state));
+}
+function tick(st){
+  const r = st.canvas.getBoundingClientRect();
+  if(r.width>0){
+    st.renderer.setSize(r.width,r.height,false);
+    st.camera.aspect=r.width/r.height; st.camera.updateProjectionMatrix();
+  }
+  const t = stillM?1.2:performance.now()/1000;
+  if(!st.drag && !stillM){ st.rotY+=st.vel; st.vel*=.955;
+    if(Math.abs(st.vel)<.0008) st.rotY+=.004; }
+  st.model.rotation.y = st.rotY;
+  st.model.rotation.x = .04;
+  st.model.position.y += ((stillM?0:Math.sin(t*.9)*.08) - (st.model.userData.baseY||0)) * .1;
+  if(st.model.userData.spin) st.model.userData.spin.rotation.y = t*.5;
+  if(st.model.userData.float && !stillM)
+    st.model.userData.float.position.y = .95 + Math.sin(t*1.1)*.10;
+  st.camera.lookAt(0,0,0);
+  st.renderer.render(st.scene,st.camera);
+  st.frames++;
+  if(stillM){ if(st.frames<4) requestAnimationFrame(()=>tick(st)); return; }
+  if(st.visible && !document.hidden) requestAnimationFrame(()=>tick(st));
+  else if(st.visible) setTimeout(()=>tick(st),400);
+}
+window.__initTreat3D = function(){
+  document.querySelectorAll('.treat-3d').forEach(c=>{
+    new IntersectionObserver((en,obs)=>{ if(en[0].isIntersecting){ obs.disconnect(); initCanvas(c); } },
+      {rootMargin:'240px'}).observe(c);
+  });
+};
+const wait = setInterval(()=>{ if(window.__dental3D){ clearInterval(wait); window.__initTreat3D(); } },120);
+setTimeout(()=>clearInterval(wait),8000);
 </script>
 </body>
 </html>
